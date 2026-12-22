@@ -11,7 +11,7 @@ export default function Hero() {
           <h1 className={styles.title}>{heroContent.heading}</h1>
           <p className={styles.subtitle}>
             Now live in{" "}
-            <span className={styles.locationHighlight}>Indirapuram, Noida</span>
+            <span className={styles.locationHighlight}>Noida , Greater Noida West, Indirapuram, Vasundhara, Vaishali, Vijay nagar</span>
           </p>
 
           <div className={styles.cta} id="download">
