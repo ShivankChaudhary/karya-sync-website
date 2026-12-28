@@ -15,6 +15,8 @@ import stepThree from "@/assets/images/Step3.png";
 import customerOne from "@/assets/images/customer-placeholder-icon1.png";
 import customerTwo from "@/assets/images/customer-placeholder-icon2.png";
 import customerThree from "@/assets/images/customer-placeholder-icon3.png";
+import TileMaison from "@/assets/images/TileMaison.png";
+import SiteSupervisor from "@/assets/images/SiteSupervisor.png";
 import { Combo } from "next/font/google";
 
 export const navLinks = [
@@ -66,6 +68,18 @@ export const services: ServiceItem[] = [
     description:
       "Expert guidance service for your construction and renovation projects.",
     image: civilConsultant,
+  },
+  {
+    title: "Tile/Marble Mason",
+    description:
+      "Choose for Floor & Wall Tiling, Marble Fitting, Repair Work & more.",
+    image: TileMaison,
+  },
+  {
+    title: "Site Supervisor",
+    description:
+      "Choose for Labour Management, Quality Checks, Work Progress & more.",
+    image: SiteSupervisor,
   },
 ];
 
